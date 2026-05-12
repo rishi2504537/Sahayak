@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# App/runtime caches
+.streamlit/
+chroma/
+chroma_db/
+.chromadb/
+.cache/
+
+# Editor/project files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Local Redis/source archives
+redis-stable/
+redis-stable.tar.gz
+redis-stable.tar.gz.*
